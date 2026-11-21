@@ -1,6 +1,36 @@
 [
   {
     "source": "Clubic",
+    "title": "À partir de quand un devoir fait avec ChatGPT devient-il de la triche ?",
+    "link": "https://www.clubic.com/dossier-638959-a-partir-de-quand-un-devoir-fait-avec-chatgpt-devient-il-de-la-triche.html",
+    "pubDate": "Sat, 21 Nov 2026 10:08:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Black Friday : une promo vous tente ? Ce prompt IA vérifie le prix et cherche moins cher ailleurs",
+    "link": "https://www.clubic.com/actualite-640222-black-friday-une-promo-vous-tente-ce-prompt-ia-verifie-le-prix-et-cherche-moins-cher-ailleurs.html",
+    "pubDate": "Sat, 21 Nov 2026 07:32:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Ras-le-bol de l'IA générative ? Canva permet enfin de couper l'interrupteur (ou presque)",
+    "link": "https://www.clubic.com/actualite-640099-ras-le-bol-de-l-ia-generative-canva-permet-enfin-de-couper-l-interrupteur-ou-presque.html",
+    "pubDate": "Sat, 21 Nov 2026 07:01:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Gravity IA : un PC à base de RTX 5060 Ti est-il un bon client pour l’IA locale ?",
+    "link": "https://www.clubic.com/actualite-640288-gravity-ia-un-pc-a-base-de-rtx-5060-ti-est-il-un-bon-client-pour-l-ia-locale.html",
+    "pubDate": "Fri, 20 Nov 2026 17:30:00 GMT"
+  },
+  {
+    "source": "Actu IA",
+    "title": "Mistral fait de Singapour son siège Asie-Pacifique et un pôle de recherche",
+    "link": "https://www.actuia.com/actualite/mistral-fait-de-singapour-son-siege-asie-pacifique-et-un-pole-de-recherche/",
+    "pubDate": "Fri, 20 Nov 2026 14:42:40 +0000"
+  },
+  {
+    "source": "Clubic",
     "title": "Le Français Mistral a choisi Singapour pour exporter son IA dite \"souveraine\" en Asie",
     "link": "https://www.clubic.com/actualite-640306-le-francais-mistral-a-choisi-singapour-pour-exporter-son-ia-dite-souveraine-en-asie.html",
     "pubDate": "Fri, 20 Nov 2026 14:19:00 GMT"
@@ -24,22 +54,10 @@
     "pubDate": "Fri, 20 Nov 2026 10:17:39 +0000"
   },
   {
-    "source": "Clubic",
-    "title": "Un vrai éclair l'entrée en Bourse d'Anthropic, qui lève 81 milliards, avant que l'action ne redescende",
-    "link": "https://www.clubic.com/actualite-640210-un-vrai-eclair-l-entree-en-bourse-d-anthropic-qui-leve-81-milliards-avant-que-l-action-ne-redescende.html",
-    "pubDate": "Fri, 20 Nov 2026 08:49:00 GMT"
-  },
-  {
     "source": "Actu IA",
     "title": "Styliser son raisonnement rend un modèle d'IA moins surveillable",
     "link": "https://www.actuia.com/actualite/styliser-son-raisonnement-rend-un-modele-dia-moins-surveillable/",
     "pubDate": "Fri, 20 Nov 2026 06:30:00 +0000"
-  },
-  {
-    "source": "Clubic",
-    "title": "Apple préparerait son propre agent IA complet pour concurrencer ChatGPT",
-    "link": "https://www.clubic.com/actualite-640186-apple-preparerait-son-propre-agent-ia-complet-pour-concurrencer-chatgpt.html",
-    "pubDate": "Fri, 20 Nov 2026 06:00:00 GMT"
   },
   {
     "source": "Actu IA",
@@ -48,27 +66,9 @@
     "pubDate": "Thu, 19 Nov 2026 18:00:00 +0000"
   },
   {
-    "source": "Clubic",
-    "title": "ASUS Agent Computer : ce PC RTX 5060 Ti 16 Go peut-il réduire la facture des agents IA cloud ?",
-    "link": "https://www.clubic.com/actualite-639694-asus-agent-computer-ce-pc-rtx-5060-ti-16-go-peut-il-reduire-la-facture-des-agents-ia-cloud.html",
-    "pubDate": "Thu, 19 Nov 2026 17:30:00 GMT"
-  },
-  {
-    "source": "Clubic",
-    "title": "Cette IA gratuite pourrait bien vous faire passer des fêtes de fin d'année du tonnerre !",
-    "link": "https://www.clubic.com/actualite-635509-cette-ia-gratuite-pourrait-bien-vous-faire-passer-des-fetes-de-fin-d-annee-du-tonnerre.html",
-    "pubDate": "Thu, 19 Nov 2026 16:45:00 GMT"
-  },
-  {
     "source": "Actu IA",
     "title": "Le standard ANS fait du nom de domaine l'identité des agents IA",
     "link": "https://www.actuia.com/actualite/le-standard-ans-fait-du-nom-de-domaine-lidentite-des-agents-ia/",
     "pubDate": "Thu, 19 Nov 2026 16:00:00 +0000"
-  },
-  {
-    "source": "Clubic",
-    "title": "Gemini 4 Neon : le nouveau modèle IA de Google promet plus de vitesse et de puissance",
-    "link": "https://www.clubic.com/actualite-640117-gemini-4-neon-le-nouveau-modele-ia-de-google-promet-plus-de-vitesse-et-de-puissance.html",
-    "pubDate": "Thu, 19 Nov 2026 15:15:00 GMT"
   }
 ]
