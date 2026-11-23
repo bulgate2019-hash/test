@@ -1,5 +1,5 @@
 {
-  "generated_at_iso": "2026-11-22T13:50:52.859Z",
+  "generated_at_iso": "2026-11-23T16:58:40.306Z",
   "top10_overall": [
     {
       "rank": 1,
@@ -14,17 +14,17 @@
     {
       "rank": 3,
       "model": "Gemini 4 Neon (High)",
-      "overall": 1513
+      "overall": 1512
     },
     {
       "rank": 4,
       "model": "Muse Wonder (Max)",
-      "overall": 1511
+      "overall": 1512
     },
     {
       "rank": 5,
       "model": "Claude Opus 5.5 (High)",
-      "overall": 1506
+      "overall": 1507
     },
     {
       "rank": 6,
@@ -33,18 +33,18 @@
     },
     {
       "rank": 7,
-      "model": "Claude Fable 5.2 (Max)",
-      "overall": 1503
-    },
-    {
-      "rank": 8,
       "model": "Claude Opus 4.6 (High)",
       "overall": 1503
     },
     {
+      "rank": 8,
+      "model": "Claude Fable 5.2 (Max)",
+      "overall": 1502
+    },
+    {
       "rank": 9,
       "model": "Claude Fable 5.1 (Max)",
-      "overall": 1503
+      "overall": 1502
     },
     {
       "rank": 10,
@@ -66,7 +66,7 @@
     {
       "rank": 3,
       "model": "Gemini 4 Neon (High)",
-      "overall": 1513
+      "overall": 1512
     }
   ]
 }
