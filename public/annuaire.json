@@ -340,7 +340,7 @@
         "tags": [
           "dead"
         ],
-        "failures": 64
+        "failures": 65
       },
       {
         "name": "Google Colab",
