@@ -1,42 +1,42 @@
 [
   {
-    "name": "overads.io",
-    "desc": "Marketing and GTM that run while you sleep",
-    "url": "https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Voice Cursor",
+    "desc": "Speak to your computer. It handles the rest",
+    "url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "RetainIQ",
-    "desc": "Know which customers need attention, why & what to do next",
-    "url": "https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Skillland",
+    "desc": "Agent skills, scored before you install them",
+    "url": "https://www.producthunt.com/products/skillland?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Superrelay",
-    "desc": "One inbox for every app you ship, never priced per ticket",
-    "url": "https://www.producthunt.com/products/superrelay?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "GLM-5.4",
+    "desc": "Z.ai's first loop transformer, built for coding",
+    "url": "https://www.producthunt.com/products/z-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Dex Telemetry",
-    "desc": "Open-source Datadog for analytics",
-    "url": "https://www.producthunt.com/products/dex-by-exmergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "ContentIn for Agents",
+    "desc": "Schedule LinkedIn posts from Claude or ChatGPT, free",
+    "url": "https://www.producthunt.com/products/contentin?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "GrayPass",
-    "desc": "Verify who’s in control before agents make sensitive actions",
-    "url": "https://www.producthunt.com/products/graypass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Scholar Search by Context.dev",
+    "desc": "Find research papers from what you half remember",
+    "url": "https://www.producthunt.com/products/context-dev?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "NOVA",
-    "desc": "Development to deployment, and everything after.",
-    "url": "https://www.producthunt.com/products/nova-26?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Munito AI",
+    "desc": "EU inference API for open models, private by default",
+    "url": "https://www.producthunt.com/products/munito-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "airoom",
-    "desc": "An open-source control room for your Claude Code agents",
-    "url": "https://www.producthunt.com/products/airoom?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "AdsGroom",
+    "desc": "Launch Meta & Google Search Ads with AI",
+    "url": "https://www.producthunt.com/products/adsgroom?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Microsoft-Decision-1.1",
-    "desc": "Microsoft's decision model: calibrated, 2x faster, now GA",
-    "url": "https://www.producthunt.com/products/microsoft-decision-1-1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Bobble.do",
+    "desc": "Every Mac deserves its own bobblehead",
+    "url": "https://www.producthunt.com/products/bobble-do?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   }
 ]
