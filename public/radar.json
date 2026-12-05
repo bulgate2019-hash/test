@@ -1,42 +1,42 @@
 [
   {
-    "name": "hiCreator",
-    "desc": "Turn a product link into a signed influencer campaign",
-    "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Clipjack",
+    "desc": "Turn GTA VI streams into clips people replay",
+    "url": "https://www.producthunt.com/products/clipjack?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Rook for Agent Assurance",
-    "desc": "Test your AI agents across workflows, tools and actions",
-    "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Wispr Flow Canto-2",
+    "desc": "Wispr Flow's new speech model, 10x bigger than Canto-1",
+    "url": "https://www.producthunt.com/products/wisprflow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Wiro AI",
-    "desc": "AI agents with their own computer do the work you outsource",
-    "url": "https://www.producthunt.com/products/wiro-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Notion Notetaker",
+    "desc": "Meeting memory for you, your team and your AI agents",
+    "url": "https://www.producthunt.com/products/notion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "athletedata MCP",
-    "desc": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-    "url": "https://www.producthunt.com/products/athletedata-mcp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Toat",
+    "desc": "AI assistant with its own phone, so you can put yours down",
+    "url": "https://www.producthunt.com/products/toat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Grok Build",
-    "desc": "Cursor is now Grok Build, rewritten from scratch",
-    "url": "https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Writer Mode",
+    "desc": "A calm, accessible workspace for writing, research & AI",
+    "url": "https://www.producthunt.com/products/writer-mode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "pagent",
-    "desc": "A/B tests without the work. Your AI Experiment Engineer",
-    "url": "https://www.producthunt.com/products/pagent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Marsell",
+    "desc": "Content, marketing and sales on autopilot",
+    "url": "https://www.producthunt.com/products/marsell?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Faraday for iPhone",
-    "desc": "The quickest, most organised inbox for you. Web, Mac, iOS",
-    "url": "https://www.producthunt.com/products/faraday-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "arewepostquantum.com",
+    "desc": "Check if your website uses post-quantum TLS",
+    "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Dark Studio",
-    "desc": "Turns AI agents into skilled video editors",
-    "url": "https://www.producthunt.com/products/dark-studio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Molmo 3",
+    "desc": "Open 4B/8B vision-language models with 3D grounding",
+    "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   }
 ]
