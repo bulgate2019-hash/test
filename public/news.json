@@ -1,15 +1,45 @@
 [
   {
     "source": "Clubic",
-    "title": "Claude : quel modèle et quel taux d'effort, pour quel usage concret ?",
-    "link": "https://www.clubic.com/dossier-642739-claude-quel-modele-et-quel-taux-d-effort-pour-quel-usage-concret.html",
-    "pubDate": "Sat, 05 Dec 2026 10:04:00 GMT"
+    "title": "DirectX 12 ouvre le rendu par IA aux GeForce, Radeon et Arc : la fin du chacun pour soi ?",
+    "link": "https://www.clubic.com/actualite-642937-directx-12-ouvre-le-rendu-par-ia-aux-geforce-radeon-et-arc-la-fin-du-chacun-pour-soi.html",
+    "pubDate": "Sun, 06 Dec 2026 09:02:00 GMT"
   },
   {
     "source": "Clubic",
-    "title": "J'ai essayé de tromper un détecteur d'IA avec ChatGPT et Claude : voici ce que j'ai découvert",
-    "link": "https://www.clubic.com/actualite-642871-j-ai-essaye-de-tromper-un-detecteur-d-ia-avec-chatgpt-et-claude-voici-ce-que-j-ai-decouvert.html",
-    "pubDate": "Fri, 04 Dec 2026 17:20:00 GMT"
+    "title": "YouTube ne rémunérera plus les morceaux 100 % IA avec l’argent des abonnés",
+    "link": "https://www.clubic.com/actualite-642931-youtube-morceaux-ia-revenus-abonnement-voix-artistes.html",
+    "pubDate": "Sun, 06 Dec 2026 09:00:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Qwen4 en local : quel PC ou quel Mac faut-il pour faire tourner l'IA gratuite d'Alibaba ?",
+    "link": "https://www.clubic.com/actualite-642940-qwen4-en-local-quel-pc-ou-quel-mac-faut-il-pour-faire-tourner-l-ia-gratuite-d-alibaba.html",
+    "pubDate": "Sun, 06 Dec 2026 08:05:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Quelle IA souveraine veulent les candidats à la présidentielle ?",
+    "link": "https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html",
+    "pubDate": "Sat, 05 Dec 2026 18:15:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Des pirates auraient utilisé l’IA contre la CIA et le FBI",
+    "link": "https://www.clubic.com/actualite-642919-des-pirates-auraient-utilise-l-ia-contre-la-cia-et-le-fbi.html",
+    "pubDate": "Sat, 05 Dec 2026 15:45:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Vos objets connectés peuvent profiter de l'IA sans être remplacés, à une condition",
+    "link": "https://www.clubic.com/dossier-642736-vos-objets-connectes-peuvent-profiter-de-l-ia-sans-etre-remplaces-a-une-condition.html",
+    "pubDate": "Sat, 05 Dec 2026 15:11:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Claude : quel modèle et quel taux d'effort, pour quel usage concret ?",
+    "link": "https://www.clubic.com/dossier-642739-claude-quel-modele-et-quel-taux-d-effort-pour-quel-usage-concret.html",
+    "pubDate": "Sat, 05 Dec 2026 10:04:00 GMT"
   },
   {
     "source": "Siècle Digital",
@@ -22,36 +52,6 @@
     "title": "WordPress mise sur l&#8217;intelligence artificielle pour transformer la création de sites web",
     "link": "https://siecledigital.fr/2026/12/04/wordpress-mise-sur-lintelligence-artificielle-pour-transformer-la-creation-de-sites-web/",
     "pubDate": "Fri, 04 Dec 2026 15:29:17 +0000"
-  },
-  {
-    "source": "Clubic",
-    "title": "La \"mort du bitcoin\" ! Avec les progrès de l'IA dans le chiffrement, certains craignent pour l'avenir de la crypto",
-    "link": "https://www.clubic.com/actualite-642838-la-mort-du-bitcoin-avec-les-progres-de-l-ia-dans-le-chiffrement-certains-craignent-pour-l-avenir-de-la-crypto.html",
-    "pubDate": "Fri, 04 Dec 2026 14:31:00 GMT"
-  },
-  {
-    "source": "Clubic",
-    "title": "Sans nouvelle antenne, Bouygues Telecom accélère grandement sa 5G grâce à l'IA d'Ericsson",
-    "link": "https://www.clubic.com/actualite-642784-sans-nouvelle-antenne-bouygues-telecom-accelere-grandement-sa-5g-grace-a-l-ia-d-ericsson.html",
-    "pubDate": "Fri, 04 Dec 2026 11:29:00 GMT"
-  },
-  {
-    "source": "Clubic",
-    "title": "Votre PS5 réclame encore une mise à jour ? Sony court après les pirates, et l'IA s'en mêle",
-    "link": "https://www.clubic.com/actualite-642772-votre-ps5-reclame-encore-une-mise-a-jour-sony-court-apres-les-pirates-et-l-ia-s-en-mele.html",
-    "pubDate": "Fri, 04 Dec 2026 10:55:00 GMT"
-  },
-  {
-    "source": "Clubic",
-    "title": "Accueil mitigé de GPT-6.2 : OpenAI accuse 20% de retard sur ses objectifs et sème le doute chez NVIDIA et AMD",
-    "link": "https://www.clubic.com/actualite-642721-accueil-mitige-de-gpt-6-2-openai-rate-ses-objectifs-de-20-et-seme-le-doute-chez-nvidia-et-amd.html",
-    "pubDate": "Fri, 04 Dec 2026 10:01:00 GMT"
-  },
-  {
-    "source": "Clubic",
-    "title": "L'IA menace-t-elle nos systèmes de chiffrement ? À l'origine de l'alerte de la NSA, OpenAI et Anthropic auraient été priées de suspendre leurs recherches",
-    "link": "https://www.clubic.com/actualite-642727-l-ia-menace-t-elle-nos-systemes-de-chiffrement-a-l-origine-de-l-alerte-de-la-nsa-openai-et-anthropic-auraient-ete-priees-de-suspendre-leurs-recherches.html",
-    "pubDate": "Fri, 04 Dec 2026 09:56:00 GMT"
   },
   {
     "source": "Actu IA",
