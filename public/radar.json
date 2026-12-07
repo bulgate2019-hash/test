@@ -1,42 +1,42 @@
 [
   {
-    "name": "Mira",
-    "desc": "The agent workspace for builders who can't stop shipping",
-    "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Gemini 4 Live & Live Translate",
+    "desc": "Faster live voice AI and speech translation in 70+ languages",
+    "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "PandaProbe",
-    "desc": "Help your agents make fewer mistakes.",
-    "url": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "OpenPencil",
+    "desc": "Open-source, self-hostable Figma-compatible design workspace",
+    "url": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Qwen4-35B-A3B",
-    "desc": "The first open-weight Qwen4 model built for local setups",
-    "url": "https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Motn 2.0",
+    "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+    "url": "https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "SixWings",
-    "desc": "Turn GEO into a service your agency can sell and deliver",
-    "url": "https://www.producthunt.com/products/sixwings?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "SubQ Savant",
+    "desc": "A 4M-token reasoning model for long documents and code",
+    "url": "https://www.producthunt.com/products/subq-savant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Human Required",
-    "desc": "Human Required is a Mac focus app for AI coding",
-    "url": "https://www.producthunt.com/products/human-required?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Index for Mac",
+    "desc": "A Finder that finds things for you",
+    "url": "https://www.producthunt.com/products/unite-for-macos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "dl.new",
-    "desc": "A router with a flat bill for your coding agent",
-    "url": "https://www.producthunt.com/products/dl-new?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Morrow - Company Brain / Company OS",
+    "desc": "One brain for your company's people and AI agents",
+    "url": "https://www.producthunt.com/products/morrow-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "TixSight",
-    "desc": "Know what your tickets are worth and when to sell",
-    "url": "https://www.producthunt.com/products/tixsight?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Cruise",
+    "desc": "Open-source software factory: from ticket to reviewed PR",
+    "url": "https://www.producthunt.com/products/cruise-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Periphery",
-    "desc": "Find everyone your feature breaks for, before you ship it",
-    "url": "https://www.producthunt.com/products/periphery-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Alesia",
+    "desc": "On-device AI Firewall for Agents, Data & Shadow AI",
+    "url": "https://www.producthunt.com/products/alesia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   }
 ]
