@@ -1,42 +1,42 @@
 [
   {
-    "name": "Gemini 4 Live & Live Translate",
-    "desc": "Faster live voice AI and speech translation in 70+ languages",
-    "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Evals by Agnost AI",
+    "desc": "Self-maintaining evals for your AI agents",
+    "url": "https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "OpenPencil",
-    "desc": "Open-source, self-hostable Figma-compatible design workspace",
-    "url": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Concourse",
+    "desc": "Build proactive finance AI agents on your data",
+    "url": "https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Motn 2.0",
-    "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas",
-    "url": "https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Buffy by Freebuff",
+    "desc": "Your 100% free, unlimited personal AI assistant",
+    "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "SubQ Savant",
-    "desc": "A 4M-token reasoning model for long documents and code",
-    "url": "https://www.producthunt.com/products/subq-savant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "MagicOS by Magic Patterns",
+    "desc": "Claude Design alternative",
+    "url": "https://www.producthunt.com/products/magicpatterns?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Index for Mac",
-    "desc": "A Finder that finds things for you",
-    "url": "https://www.producthunt.com/products/unite-for-macos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "OfinTech Desk 2.0",
+    "desc": "Accounting workspace for computing based on your books",
+    "url": "https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Morrow - Company Brain / Company OS",
-    "desc": "One brain for your company's people and AI agents",
-    "url": "https://www.producthunt.com/products/morrow-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Trigger.dev: Agent observability",
+    "desc": "See why your AI agent runs fail, then fix and replay them",
+    "url": "https://www.producthunt.com/products/trigger-dev?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Cruise",
-    "desc": "Open-source software factory: from ticket to reviewed PR",
-    "url": "https://www.producthunt.com/products/cruise-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Mo for Pull Requests ",
+    "desc": "Catch bugs before you merge with automated PR testing",
+    "url": "https://www.producthunt.com/products/momentic-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Alesia",
-    "desc": "On-device AI Firewall for Agents, Data & Shadow AI",
-    "url": "https://www.producthunt.com/products/alesia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Makelead",
+    "desc": "The AI sales rep that books meetings for you",
+    "url": "https://www.producthunt.com/products/makelead?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   }
 ]
