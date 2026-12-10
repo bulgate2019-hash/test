@@ -1,42 +1,42 @@
 [
   {
-    "name": "Lenz",
-    "desc": "The second pair of eyes for your ChatGPT & Claude work",
-    "url": "https://www.producthunt.com/products/lenz-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Bond",
+    "desc": "The AI manager for your work",
+    "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Switch AI",
-    "desc": "Your AI agents are now teammates in Slack or Teams",
-    "url": "https://www.producthunt.com/products/switch-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Ideogram 4.6 Dev",
+    "desc": "Open-weights image editing model you can run on 24 GB",
+    "url": "https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Viktor Jobs",
-    "desc": "Delegate outcomes, not tasks",
-    "url": "https://www.producthunt.com/products/viktor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Tavus PAL Portal",
+    "desc": "In-person AI kiosk that talks, listens and takes orders",
+    "url": "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Mistral Crashtral",
-    "desc": "Mistral's physics model for frontal crash simulation",
-    "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Encore",
+    "desc": "Let your agent ship to production in your own cloud",
+    "url": "https://www.producthunt.com/products/encore-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Nano Banana 3",
-    "desc": "Google's image model with 8K output, transparency and layers",
-    "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Smooth AI",
+    "desc": "Real-time AI for global professionals",
+    "url": "https://www.producthunt.com/products/smooth-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Mina 2.0",
-    "desc": "AI sales teammate that works the whole call with your reps",
-    "url": "https://www.producthunt.com/products/mina-meeting-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Gemini Minis",
+    "desc": "An agent model built for privacy and teamwork",
+    "url": "https://www.producthunt.com/products/g-suite-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Cora by Canva",
-    "desc": "Canva's AI agent that builds whole projects, fully editable",
-    "url": "https://www.producthunt.com/products/canva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "MiniMax Code",
+    "desc": "Coding harness and desktop agent built for token efficiency",
+    "url": "https://www.producthunt.com/products/minimax?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Vevos",
-    "desc": "Give your AI agents a playbook, and proof they followed it",
-    "url": "https://www.producthunt.com/products/vevos-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Dotmail by OpenAI",
+    "desc": "Give your ChatGPT agent its own email address",
+    "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   }
 ]
