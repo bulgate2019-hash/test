@@ -1,5 +1,29 @@
 [
   {
+    "source": "Clubic",
+    "title": "Anthropic : un modèle invente un langage secret pour ne pas être compris des chercheurs",
+    "link": "https://www.clubic.com/actualite-644116-anthropic-un-modele-invente-un-langage-secret-pour-ne-pas-etre-compris-des-chercheurs.html",
+    "pubDate": "Sat, 12 Dec 2026 13:44:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Claude : pourquoi vous atteignez votre limite, et comment la faire durer",
+    "link": "https://www.clubic.com/dossier-642865-claude-pourquoi-vous-atteignez-votre-limite-et-comment-la-faire-durer.html",
+    "pubDate": "Sat, 12 Dec 2026 10:04:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Informatique quantique et IA : comment les VPN anticipent les nouvelles menaces cryptographiques",
+    "link": "https://www.clubic.com/dossier-540725-informatique-quantique-et-ia-comment-les-vpn-anticipent-les-nouvelles-menaces-cryptographiques.html",
+    "pubDate": "Sat, 12 Dec 2026 08:32:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "ChatGPT et Claude à vie à 23,06€ : le Black Friday est fini, mais 1min.AI Pro reste sous les 24€ chez StackSocial",
+    "link": "https://www.clubic.com/bons-plans-644062-chatgpt-et-claude-a-vie-a-23-06-le-black-friday-est-fini-mais-1min-ai-pro-reste-sous-les-24-chez-stacksocial.html",
+    "pubDate": "Sat, 12 Dec 2026 06:57:00 GMT"
+  },
+  {
     "source": "Siècle Digital",
     "title": "Google améliore son outil gratuit pour distinguer les vraies photos des images générées par IA",
     "link": "https://siecledigital.fr/2026/12/11/google-ameliore-son-outil-gratuit-pour-distinguer-les-vraies-photos-des-images-generees-par-ia/",
@@ -42,33 +66,9 @@
     "pubDate": "Fri, 11 Dec 2026 12:38:00 +0000"
   },
   {
-    "source": "Clubic",
-    "title": "OpenAI ouvre sa première filiale en Chine",
-    "link": "https://www.clubic.com/actualite-644020-openai-ouvre-sa-premiere-filiale-en-chine.html",
-    "pubDate": "Fri, 11 Dec 2026 12:29:00 GMT"
-  },
-  {
     "source": "Actu IA",
     "title": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
     "link": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
     "pubDate": "Fri, 11 Dec 2026 12:04:18 +0000"
-  },
-  {
-    "source": "Actu IA",
-    "title": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
-    "link": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
-    "pubDate": "Fri, 11 Dec 2026 11:54:00 +0000"
-  },
-  {
-    "source": "Actu IA",
-    "title": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
-    "link": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
-    "pubDate": "Fri, 11 Dec 2026 11:14:00 +0000"
-  },
-  {
-    "source": "Actu IA",
-    "title": "La vague de cyberattaques attribuées à l'IA use la défense par son volume",
-    "link": "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/",
-    "pubDate": "Fri, 11 Dec 2026 10:30:00 +0000"
   }
 ]

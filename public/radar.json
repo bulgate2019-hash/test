@@ -1,42 +1,42 @@
 [
   {
-    "name": "Claude Duet",
-    "desc": "Proactive AI agent for work",
-    "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Weaver",
+    "desc": "Your proactive AI agent for email and message",
+    "url": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Nico",
-    "desc": "AI desktop buddy. Share your screen, talk about anything.",
-    "url": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "GPT-6.3 Astra",
+    "desc": "OpenAI's new flagship that sees, hears and works for hours",
+    "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Claude Explore",
-    "desc": "Find, remix, and share what people make with Claude",
-    "url": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Amazon Trainium3SR",
+    "desc": "AWS's two-chip inference system for faster token output",
+    "url": "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Tacit Headphones",
-    "desc": "Headphones that turn silently mouthed words into AI prompts",
-    "url": "https://www.producthunt.com/products/tacit-headphones?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Tickabee",
+    "desc": "Schedule social media inside ChatGPT and Claude",
+    "url": "https://www.producthunt.com/products/tickabee?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Exa 3.1",
-    "desc": "Faster search for AI agents, with a bigger structured index",
-    "url": "https://www.producthunt.com/products/exa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Sonura 1.0",
+    "desc": "Audio and visual studio with a browser-based DAW",
+    "url": "https://www.producthunt.com/products/sonura?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Koyal TTS by Plivo",
-    "desc": "TTS for voice agents native in 14+ languages all <200ms",
-    "url": "https://www.producthunt.com/products/plivo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Wenya",
+    "desc": "Find a time that works for everyone, right in the chat",
+    "url": "https://www.producthunt.com/products/wenya?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Lumo Code",
-    "desc": "Private AI coding for your terminal",
-    "url": "https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Roma",
+    "desc": "The to-do list for your AI agents",
+    "url": "https://www.producthunt.com/products/roma-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Brandfetch for ChatGPT",
-    "desc": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
-    "url": "https://www.producthunt.com/products/brandfetch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Echoes",
+    "desc": "Call anyone, in any language, in a voice like yours",
+    "url": "https://www.producthunt.com/products/echoes-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   }
 ]
