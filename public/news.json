@@ -1,6 +1,42 @@
 [
   {
     "source": "Clubic",
+    "title": "Un Ukrainien a codé avec Claude Code un jeu où vous défendez Kiev contre les drones russes",
+    "link": "https://www.clubic.com/actualite-644161-kyiv-2027-jeu-defense-kiev-claude-code-steam.html",
+    "pubDate": "Sun, 13 Dec 2026 15:28:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Wikipédia ouvre un calendrier de l'Avent pour nettoyer ses sources générées par IA",
+    "link": "https://www.clubic.com/actualite-644149-wikipedia-noel-sans-ia-sites-generes-par-ia-sources.html",
+    "pubDate": "Sun, 13 Dec 2026 12:15:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "Un hacker interpellé pour avoir piraté le RN et l'OM en se disant testeur de sécurité auprès d'une IA",
+    "link": "https://www.clubic.com/actualite-644146-hacker-84city-interpelle-piratage-rn-om-ia.html",
+    "pubDate": "Sun, 13 Dec 2026 11:20:00 GMT"
+  },
+  {
+    "source": "Actu IA",
+    "title": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+    "link": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+    "pubDate": "Sun, 13 Dec 2026 11:02:19 +0000"
+  },
+  {
+    "source": "Clubic",
+    "title": "Interview ArkiaSuite : le cloud souverain à taille humaine, codé avec l'IA en Savoie",
+    "link": "https://www.clubic.com/dossier-641167-interview-arkiasuite.html",
+    "pubDate": "Sun, 13 Dec 2026 10:08:00 GMT"
+  },
+  {
+    "source": "Clubic",
+    "title": "J'ai laissé Muse, l'IA de Meta, gérer ma semaine : il a tout bien fait, sauf me rassurer",
+    "link": "https://www.clubic.com/dossier-643669-j-ai-laisse-muse-l-ia-de-meta-gerer-ma-semaine-il-a-tout-bien-fait-sauf-me-rassurer.html",
+    "pubDate": "Sun, 13 Dec 2026 08:02:00 GMT"
+  },
+  {
+    "source": "Clubic",
     "title": "Anthropic : un modèle invente un langage secret pour ne pas être compris des chercheurs",
     "link": "https://www.clubic.com/actualite-644116-anthropic-un-modele-invente-un-langage-secret-pour-ne-pas-etre-compris-des-chercheurs.html",
     "pubDate": "Sat, 12 Dec 2026 13:44:00 GMT"
@@ -34,41 +70,5 @@
     "title": "Anthropic estime que l&#8217;IA pourrait surpasser les meilleurs experts humains dans la plupart des disciplines dès 2028",
     "link": "https://siecledigital.fr/2026/12/11/anthropic-estime-que-lia-pourrait-surpasser-les-meilleurs-experts-humains-dans-la-plupart-des-disciplines-des-2028/",
     "pubDate": "Fri, 11 Dec 2026 16:14:37 +0000"
-  },
-  {
-    "source": "Clubic",
-    "title": "OpenAI pourrait lancer GPT‑6.3 Astra aujourd’hui",
-    "link": "https://www.clubic.com/actualite-644029-openai-pourrait-lancer-gpt-6-3-astra-aujourd-hui.html",
-    "pubDate": "Fri, 11 Dec 2026 13:52:00 GMT"
-  },
-  {
-    "source": "Clubic",
-    "title": "Publicité : Disney, Google et Yahoo financent, sans doute à leur insu, les fermes de contenus générés par IA",
-    "link": "https://www.clubic.com/actualite-643957-publicite-disney-google-et-yahoo-financent-sans-doute-a-leur-insu-les-fermes-de-contenus-generes-par-ia.html",
-    "pubDate": "Fri, 11 Dec 2026 13:20:00 GMT"
-  },
-  {
-    "source": "Clubic",
-    "title": "IA : pour le patron d'Anthropic, Jensen Huang et Mark Zuckerberg ne comprennent pas les défis posés par l'IA",
-    "link": "https://www.clubic.com/actualite-644023-ia-pour-le-patron-d-anthropic-jensen-huang-et-mark-zuckerberg-ne-comprennent-pas-les-defis-poses-par-l-ia.html",
-    "pubDate": "Fri, 11 Dec 2026 13:16:00 GMT"
-  },
-  {
-    "source": "Clubic",
-    "title": "Xiaomi serait le premier contructeur à intégrer la puce IA Firewheel de Qualcomm",
-    "link": "https://www.clubic.com/actualite-644026-xiaomi-serait-le-premier-contructeur-a-integrer-la-puce-ia-firewheel-de-qualcomm.html",
-    "pubDate": "Fri, 11 Dec 2026 13:10:00 GMT"
-  },
-  {
-    "source": "Actu IA",
-    "title": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
-    "link": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
-    "pubDate": "Fri, 11 Dec 2026 12:38:00 +0000"
-  },
-  {
-    "source": "Actu IA",
-    "title": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
-    "link": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
-    "pubDate": "Fri, 11 Dec 2026 12:04:18 +0000"
   }
 ]

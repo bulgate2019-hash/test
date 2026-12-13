@@ -1,42 +1,42 @@
 [
   {
-    "name": "Weaver",
-    "desc": "Your proactive AI agent for email and message",
-    "url": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "SoftSync",
+    "desc": "The all-in-one AI CRM for growth",
+    "url": "https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "GPT-6.3 Astra",
-    "desc": "OpenAI's new flagship that sees, hears and works for hours",
-    "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "DocsAlot Support Widget",
+    "desc": "AI support answers from your docs, right on your website",
+    "url": "https://www.producthunt.com/products/docsalot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Amazon Trainium3SR",
-    "desc": "AWS's two-chip inference system for faster token output",
-    "url": "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Gemini Transcribe 1 & Live 1",
+    "desc": "Google's speech-to-text for live calls and long recordings",
+    "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Tickabee",
-    "desc": "Schedule social media inside ChatGPT and Claude",
-    "url": "https://www.producthunt.com/products/tickabee?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Google MedGemma 2",
+    "desc": "Google's open health AI model that runs on a phone",
+    "url": "https://www.producthunt.com/products/google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Sonura 1.0",
-    "desc": "Audio and visual studio with a browser-based DAW",
-    "url": "https://www.producthunt.com/products/sonura?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "ArtifactKit",
+    "desc": "One home for the artifacts you make with any AI agent",
+    "url": "https://www.producthunt.com/products/artifactkit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Wenya",
-    "desc": "Find a time that works for everyone, right in the chat",
-    "url": "https://www.producthunt.com/products/wenya?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Treehouse",
+    "desc": "A shared folder for your team and your AI agents",
+    "url": "https://www.producthunt.com/products/treehouse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Roma",
-    "desc": "The to-do list for your AI agents",
-    "url": "https://www.producthunt.com/products/roma-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "LittlePost",
+    "desc": "Talk to your phone, and a real photo postcard is mailed",
+    "url": "https://www.producthunt.com/products/littlepost?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   },
   {
-    "name": "Echoes",
-    "desc": "Call anyone, in any language, in a voice like yours",
-    "url": "https://www.producthunt.com/products/echoes-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
+    "name": "Free AI Mastering",
+    "desc": "AI mastering that runs in your browser – no upload to master",
+    "url": "https://www.producthunt.com/products/free-ai-mastering?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Mon+Radar+Bot+%28ID%3A+287686%29"
   }
 ]
